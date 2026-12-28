@@ -1,6 +1,6 @@
 # Sidus Software website: design
 
-Status: waiting for approval.
+Status: approved on 2026-12-28.
 
 ## Intent
 
@@ -52,14 +52,14 @@ Header (name, language link), headline, three products, footer.
 
 ## Files
 
-`index.html`, `it/index.html`, `style.css`, `icon.svg` (a star), `fonts/` (Jost and its license), `CNAME`,
+`index.html`, `it/index.html`, `style.css`, `icon.svg` (a star), `sky.svg`, `constellation.svg`, `fonts/` (Jost and its license), `CNAME`,
 `.nojekyll`, `README.md`.
 
 ## Calls made by the builder, open to correction
 
 - GitHub Pages serves the root of `main`, with no workflow. This document is therefore reachable on the site too;
   the repository is already public.
-- Links between the site's own files are relative, so the site also works on its `github.io` address and from disk.
+- Links between the site's own files are relative, so the site also works on its `github.io` address.
 - No JavaScript, no external requests; the font is served by the site.
 - The privacy line, because GitHub Pages logs IP addresses. It links to GitHub's privacy statement.
 - `hreflang` links and a description on each page for search engines.

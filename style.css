@@ -1,0 +1,49 @@
+/* Jost, SIL Open Font License 1.1: fonts/OFL.txt */
+@font-face{font-family:Jost;font-weight:100 900;font-display:swap;src:url(fonts/jost-latin-wght-normal.woff2) format('woff2')}
+:root{color-scheme:dark;--sky:#12235a;--ink:#e8eefc;--dim:#b9c7f0}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--sky) url(sky.svg) top/cover;color:var(--ink);font:1.1875rem/1.45 Jost,system-ui,sans-serif}
+.map{max-width:80rem;margin:auto;padding:2.25rem clamp(1.25rem,5vw,4rem)}
+h1,h2,p{margin:0}
+a{color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:3px solid #ffd166;outline-offset:4px}
+
+/* Hides the chart lines behind the text. */
+header>*,.intro,article,footer>*{background:var(--sky);box-shadow:0 0 0 .6rem var(--sky)}
+
+header,footer{display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between;align-items:baseline}
+header strong{font-size:1.4375rem;font-weight:600}
+nav a,footer>a{display:inline-block;padding:.5rem 0}
+.intro{width:fit-content;margin:3.5rem 0}
+h1{font-size:clamp(2.4rem,6vw,3.625rem);font-weight:500;line-height:1.06;letter-spacing:-.015em;text-wrap:balance}
+.intro p{margin-top:1rem;font-size:1.3125rem;color:var(--dim)}
+footer{font-size:1.0625rem}
+footer p{max-width:46rem}
+
+article{position:relative;margin:0 0 3.5rem 3.25rem}
+article::before{content:"";position:absolute;z-index:1;top:0;left:-3.25rem;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--star)}
+article:not(:last-of-type)::after{content:"";position:absolute;top:3rem;bottom:-3rem;left:-2.0625rem;border-left:2px solid var(--ink)}
+.pylentra{--star:#b9a2ff}
+.adiutor{--star:#62b0ff}
+.versalia{--star:#ff6a5f}
+h2{font-size:2.125rem;font-weight:600;line-height:1.15}
+article .os{margin:.25rem 0 1rem;font-size:1.0625rem;color:var(--dim)}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;align-items:center}
+.links a{padding:.5rem 0}
+.links .get{padding:.6rem 1.625rem;background:var(--ink);color:var(--sky);font-weight:600;text-decoration:none}
+.links .get:hover{background:var(--star)}
+
+/* Star positions here must match the points in constellation.svg. */
+@media(min-width:68.75em){
+.map{position:relative;height:73.75rem;background:url(constellation.svg) 0 0/100% 100%}
+.intro{margin-top:2.75rem}
+article{position:absolute;margin:0;width:min(23.25rem,30%)}
+article::before{top:-.1rem;box-shadow:0 0 0 .5rem var(--sky)}
+article:not(:last-of-type)::after{content:none}
+.pylentra{top:17.65rem;left:calc(62.5% + 2.75rem)}
+.versalia{top:51.95rem;left:calc(61.7% + 2.75rem)}
+.pylentra::before,.versalia::before{left:-4rem}
+.adiutor{top:47.25rem;left:calc(16.4% - 6.25rem);width:23.25rem}
+.adiutor::before{top:-12.73rem;left:5rem}
+footer{position:absolute;bottom:2rem;left:clamp(1.25rem,5vw,4rem);right:clamp(1.25rem,5vw,4rem);align-items:end}
+}
